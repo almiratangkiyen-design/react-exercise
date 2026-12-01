@@ -1,32 +1,73 @@
-# React + TypeScript + Vite
+# React Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A web-based frontend application built using React. This project connects to a backend API to support application features such as user authentication, posts, and product management.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- User Authentication
+- Login and Registration
+- Post Management
+- Product Display
+- API Integration
+- Reusable React Components
+- Responsive User Interface
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Axios
+- REST API
 
-## Expanding the Oxlint configuration
+## Project Structure
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```text
+react-frontend/
+├── public/
+├── src/
+│   ├── api/
+│   ├── components/
+│   ├── App.js
+│   ├── index.css
+│   └── index.js
+├── package.json
+└── README.md
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Installation and Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/almiratangkiyen-design/react-frontend.git
+```
+
+2. Navigate to the project folder:
+
+```bash
+cd react-frontend
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server using the appropriate script configured in `package.json`.
+
+## Backend Connection
+
+Make sure the backend API is running and that the API base URL in the frontend configuration is correct.
+
+## Repository
+
+[GitHub - React Frontend](https://github.com/almiratangkiyen-design/react-frontend)
+
+## Author
+
+**Almira Danica Tangkiyen**
+
+Information Technology Student
