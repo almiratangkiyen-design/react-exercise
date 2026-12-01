@@ -1,0 +1,74 @@
+.post-page {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+/* ---------- form ---------- */
+.post-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.post-form textarea {
+  width: 100%;
+  min-height: 85px;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  resize: vertical;
+}
+
+.post-form textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.post-form textarea::placeholder {
+  color: var(--color-disabled);
+}
+
+/* ---------- button ---------- */
+.btn {
+  padding: 8px 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--color-primary);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn:hover:not(:disabled) {
+  background-color: var(--color-primary-hover);
+}
+
+.btn:disabled {
+  background-color: var(--color-disabled);
+  cursor: not-allowed;
+}
+
+/* ---------- list ---------- */
+.post-list {
+  margin-top: 16px;
+}
+
+/* ---------- status messages ---------- */
+.post-status {
+  margin: 32px 0;
+  text-align: center;
+  color: var(--color-text-muted);
+}
+
+.post-error {
+  margin-top: 16px;
+  padding: 12px;
+  border-radius: 6px;
+  background-color: #fee2e2;
+  color: #991b1b;
+  text-align: center;
+}

@@ -1,0 +1,31 @@
+.post-item {
+  padding: 20px 20px 19px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  line-height: 22px;
+}
+
+.post-username {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-text-dark);
+}
+
+.post-timestamp {
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+.post-message {
+  margin: 0;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  word-break: break-word;
+}
