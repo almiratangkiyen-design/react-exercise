@@ -1,0 +1,93 @@
+
+.post-container {
+    width: 100%;
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.post-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.post-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.post-textarea {
+    width: 100%;
+    min-height: 120px;
+    padding: 15px;
+    resize: vertical;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    outline: none;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+.post-textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1);
+}
+
+.post-error {
+    color: #dc2626;
+    font-size: 14px;
+}
+
+.post-footer {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.post-submit-btn {
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 25px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.post-submit-btn:hover {
+    background: #1d4ed8;
+}
+
+.post-submit-btn:disabled {
+    background: #9ca3af;
+    cursor: not-allowed;
+}
+
+.post-feed-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.no-posts {
+    text-align: center;
+    color: #6b7280;
+    padding: 25px;
+}
+
+@media (max-width: 600px) {
+    .post-container {
+        padding: 10px;
+        margin: 15px auto;
+    }
+
+    .post-card {
+        padding: 15px;
+    }
+}
