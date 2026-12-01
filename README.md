@@ -1,73 +1,70 @@
-# React Frontend
+React Frontend
 
-A web-based frontend application built using React. This project connects to a backend API to support application features such as user authentication, posts, and product management.
+A web-based frontend application built using React. This project connects to a backend API and provides features such as user authentication, post management, and product display.
 
-## Features
+ Available Scripts
 
-- User Authentication
-- Login and Registration
-- Post Management
-- Product Display
-- API Integration
-- Reusable React Components
-- Responsive User Interface
+In the project directory, you can run:
+ `npm start`
 
-## Technologies Used
+Runs the app in the development mode.
 
-- React.js
-- JavaScript
-- HTML5
-- CSS3
-- Axios
-- REST API
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-## Project Structure
+The page will reload when you make changes. You may also see any lint errors in the console.
 
-```text
-react-frontend/
-├── public/
-├── src/
-│   ├── api/
-│   ├── components/
-│   ├── App.js
-│   ├── index.css
-│   └── index.js
-├── package.json
-└── README.md
-```
+ `npm test`
 
-## Installation and Setup
+Launches the test runner in the interactive watch mode.
 
-1. Clone the repository:
+See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-```bash
-git clone https://github.com/almiratangkiyen-design/react-frontend.git
-```
+ `npm run build`
 
-2. Navigate to the project folder:
+Builds the app for production to the `build` folder.
 
-```bash
-cd react-frontend
-```
+It correctly bundles React in production mode and optimizes the build for the best performance.
 
-3. Install dependencies:
+The build is minified and the filenames include the hashes. Your app is ready to be deployed!
 
-```bash
-npm install
-```
+See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-4. Start the development server using the appropriate script configured in `package.json`.
+ `npm run eject`
 
-## Backend Connection
+Note: this is a one-way operation. Once you `eject`, you can't go back!
 
-Make sure the backend API is running and that the API base URL in the frontend configuration is correct.
+If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
 
-## Repository
+Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc.) right into your project so you have full control over them. All the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-[GitHub - React Frontend](https://github.com/almiratangkiyen-design/react-frontend)
+You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However, we understand that this wouldn't be useful if you couldn't customize it when you are ready for it.
 
-## Author
+ Learn More
 
-**Almira Danica Tangkiyen**
+You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
-Information Technology Student
+To learn React, check out the [React documentation](https://reactjs.org/).
+
+### Code Splitting
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+
+Analyzing the Bundle Size
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+
+ Making a Progressive Web App
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+
+Advanced Configuration
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+
+Deployment
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+
+`npm run build` fails to minify
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
